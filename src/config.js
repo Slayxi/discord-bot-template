@@ -13,4 +13,5 @@ export const config = {
   clientId: process.env.CLIENT_ID,
   guildId: process.env.GUILD_ID || null,
   modLogChannelId: process.env.MODLOG_CHANNEL_ID || null,
+  welcomeChannelId: process.env.WELCOME_CHANNEL_ID || null,
 };
